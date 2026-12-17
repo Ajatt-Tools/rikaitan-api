@@ -1,5 +1,8 @@
 # Rikaitan API
 
+[![Chat](https://img.shields.io/badge/chat-join-green?style=for-the-badge&logo=Element&logoColor=green)](https://tatsumoto-ren.github.io/blog/join-our-community.html)
+[![Donate](https://img.shields.io/badge/support-developer-orange?style=for-the-badge&logo=monero)](https://tatsumoto-ren.github.io/blog/donating-to-tatsumoto.html)
+
 ## Installation
 
 1. Install Python.
