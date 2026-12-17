@@ -40,7 +40,7 @@ If you have built Rikaitan from source, you need to obtain the extension ID for 
 
         Note: On Edge, the prefix will be `extension://`. **Make sure to change this to `chrome-extension://`, otherwise it will not work.**
 
-    - Copy everything before `settings.html`. For example: `chrome-extension://mbclianmdhnmblbfecpefmgjhajbioip/`.
+    - Copy everything before `settings.html`. For example: `chrome-extension://pnjdahdadbkhcfamabafkjbjblbgkodk/`.
 
         **Make sure to remember the `chrome-extension://` AND the `/` at the end of the ID!!**
 
